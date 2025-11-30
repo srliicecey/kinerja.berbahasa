@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Siswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="student-header">
+    <h1 id="namaSiswa"></h1>
+</header>
+
+<section class="skills">
+
+    <!-- TEMPLATE SETIAP KETERAMPILAN -->
+    <div class="skill-card">
+        <h2>Menyimak</h2>
+
+        <input id="file-menyimak" type="file" accept="image/*,application/pdf">
+        <input id="link-menyimak" type="text" placeholder="Tambahkan link (opsional)">
+        <button onclick="addWork('menyimak')">Tambahkan Karya</button>
+
+        <div id="list-menyimak"></div>
+    </div>
+
+    <div class="skill-card">
+        <h2>Membaca</h2>
+        <input id="file-membaca" type="file" accept="image/*,application/pdf">
+        <input id="link-membaca" type="text" placeholder="Tambahkan link (opsional)">
+        <button onclick="addWork('membaca')">Tambahkan Karya</button>
+
+        <div id="list-membaca"></div>
+    </div>
+
+    <div class="skill-card">
+        <h2>Menulis</h2>
+        <input id="file-menulis" type="file" accept="image/*,application/pdf">
+        <input id="link-menulis" type="text" placeholder="Tambahkan link (opsional)">
+        <button onclick="addWork('menulis')">Tambahkan Karya</button>
+
+        <div id="list-menulis"></div>
+    </div>
+
+    <div class="skill-card">
+        <h2>Berbicara</h2>
+        <input id="file-berbicara" type="file" accept="image/*,application/pdf">
+        <input id="link-berbicara" type="text" placeholder="Tambahkan link (opsional)">
+        <button onclick="addWork('berbicara')">Tambahkan Karya</button>
+
+        <div id="list-berbicara"></div>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

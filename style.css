@@ -1,0 +1,32 @@
+.hero {
+    background: #dff1ff;
+    padding: 20px;
+    text-align: center;
+}
+
+.guru-box, .rubrik-section, .daftar-siswa {
+    padding: 20px;
+    background: #ffffff;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.skill-card {
+    background: #f2f6ff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.work-item {
+    background: #eaf0ff;
+    margin-top: 10px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.preview-img {
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
